@@ -1,0 +1,5 @@
+{"heure": "2026-11-27 22:21:24", "agent": "climat", "action": "ventilo_on", "duree_s": 300, "priorite": 2, "justification": "Température 35.8 °C > seuil 28 °C"}
+{"heure": "2026-11-29 15:17:35", "agent": "climat", "action": "ventilo_on", "duree_s": 300, "priorite": 2, "justification": "Température 35.0 °C > seuil 28 °C"}
+{"heure": "2026-11-29 16:54:08", "agent": "climat", "action": "ventilo_on", "duree_s": 300, "priorite": 2, "justification": "Température 42.6 °C > seuil 28 °C"}
+{"heure": "2026-11-29 17:29:57", "agent": "climat", "action": "ventilo_off", "duree_s": 0, "priorite": 1, "justification": "Température 21.6 °C < seuil bas 26 °C"}
+{"heure": "2026-12-07 19:48:23", "agent": "climat", "action": "ventilo_on", "duree_s": 300, "priorite": 2, "justification": "Température 35.3 °C > seuil 28 °C"}
